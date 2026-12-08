@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ada Pesan Buat Kamu</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Audio Latar (Ganti 'musik.mp3' dengan nama file lagumu) -->
+    <audio id="bg-music" loop>
+        <source src="musik.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Layar 1: Amplop Pembuka -->
+    <div id="screen-intro" class="screen active">
+        <div class="card">
+            <div class="envelope-icon">💌</div>
+            <h2>Hai Kamu!</h2>
+            <p>Ada pesan kecil yang aku bikin khusus buat kamu. Dibuka ya?</p>
+            <button id="btn-open" class="btn primary">Buka Pesan</button>
+        </div>
+    </div>
+
+    <!-- Layar 2: Pesan Utama & Pertanyaan -->
+    <div id="screen-main" class="screen">
+        <div class="card">
+            <div class="gif-container">
+                <span class="big-heart">💖</span>
+            </div>
+            <h2 id="title-text">Untuk Kamu...</h2>
+            <p id="typing-text" class="message-box"></p>
+            
+            <div id="question-box" class="hidden">
+                <h3>Mau nggak jadi alasan aku senyum tiap hari? 🥺</h3>
+                <div class="btn-group">
+                    <button id="btn-yes" class="btn primary">Mau Banget! ❤️</button>
+                    <button id="btn-no" class="btn secondary">Nggak 😜</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Layar 3: Jawaban Diterima -->
+    <div id="screen-final" class="screen">
+        <div class="card">
+            <div class="big-heart">🥰✨</div>
+            <h2>Yeay! Makasih Ya!</h2>
+            <p>Mulai sekarang jangan sering-sering begadang, jangan telat makan, dan kabarin aku kalau ada apa-apa. Love you! ❤️</p>
+            <a id="btn-wa" href="#" target="_blank" class="btn primary">Kirim Balasan ke WhatsApp</a>
+        </div>
+    </div>
+
+    <!-- Kontainer Animasi Hati -->
+    <div id="hearts-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
